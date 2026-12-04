@@ -152,6 +152,7 @@ header .sub { color: var(--muted); font-size: 11px; }
 .modal h2 { margin-top: 0; color: var(--bad); }
 
 .sim-controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.mode-switch { display: flex; gap: 8px; }
 .kv { color: var(--muted); }
 .kv b { color: var(--text); font-weight: 600; }
 .scroll-y { max-height: 260px; overflow: auto; }

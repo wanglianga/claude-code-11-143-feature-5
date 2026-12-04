@@ -74,6 +74,10 @@ export class Fraction {
     return new Fraction(-this.num, this.den);
   }
 
+  abs(): Fraction {
+    return this.isNegative() ? this.neg() : this;
+  }
+
   inv(): Fraction {
     if (this.num === 0n) throw new Error('零没有倒数');
     const n = this.den;

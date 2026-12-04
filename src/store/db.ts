@@ -7,7 +7,14 @@ const DB_NAME = 'gear-train-orchestrator';
 const DB_VERSION = 1;
 const STORE = 'kv';
 
-export type KvKey = 'adopted-project' | 'frame-table' | 'history';
+export type KvKey =
+  | 'adopted-project'
+  | 'frame-table'
+  | 'history'
+  | 'backlash-tree'
+  | 'backlash-initial'
+  | 'backlash-commands'
+  | 'backlash-trace';
 
 let dbPromise: Promise<IDBDatabase> | null = null;
 
